@@ -8,6 +8,7 @@ Application web React + TypeScript professionnelle avec design system complet (s
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.5.3-blue?logo=typescript)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-5.4.1-646CFF?logo=vite)](https://vitejs.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4.11-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 ---
 
@@ -687,9 +688,13 @@ git push origin feature/AmazingFeature
 
 ## 📄 Licence
 
-Ce projet fait partie du système **UKBusGO / FrontBus**.
+Ce projet est sous licence **MIT** - voir le fichier [LICENSE](./LICENSE) pour plus de détails.
 
-© 2025 - Tous droits réservés.
+### En résumé
+- ✅ Libre d'utiliser, modifier et distribuer
+- ✅ Usage commercial autorisé  
+- ✅ Aucune garantie fournie
+- ⚠️ Obligation de conserver le copyright
 
 ---
 
