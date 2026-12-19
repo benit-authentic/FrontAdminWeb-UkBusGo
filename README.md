@@ -1,5 +1,11 @@
 # Admin FrontBus
 
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=20232A)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
 Interface web d'administration du prototype de billetterie universitaire UK Bus GO. J'ai imaginé et développé seul ce projet, puis je l'ai présenté à l'Université de Kara. Il n'a pas été adopté, déployé ni utilisé par l'Université, et je n'ai pas reçu de retour officiel à ce jour. Ce dépôt contient uniquement l'application d'administration ; l'API et l'application mobile sont maintenues dans des dépôts séparés.
 
 ## Fonctionnalités
