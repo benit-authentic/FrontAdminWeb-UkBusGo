@@ -19,8 +19,8 @@ const Login: React.FC = () => {
     setServerStatus("testing");
     setError("");
     try {
-      const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
-      const response = await axios.get(`${API_URL}/health`, { timeout: 5000 });
+      const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5001';
+      const response = await axios.get(`${API_URL}/health`, { timeout: 5001 });
       
       if (response.status === 200) {
         setServerStatus("success");
